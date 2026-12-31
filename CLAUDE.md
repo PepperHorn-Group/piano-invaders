@@ -8,12 +8,12 @@ Piano Invaders is a retro-styled rhythm game combining Space Invaders with piano
 
 ## Commands
 
-- **Dev server:** `npm run dev -- --host 0.0.0.0` (standalone app at `/`, embed fixture at `/embed.html`)
-- **App build:** `npm run build` -> `dist/` (nixpacks serves this)
-- **Library build:** `npm run build:lib` -> `lib/index.js`, `lib/types/`, `lib/style.css` (vite `--mode lib`, ESM only, every bare import external)
-- **Unit tests:** `npm test` (vitest + jsdom + canvas mock)
-- **E2E:** `npm run test:e2e` (Playwright/Chromium against the embed fixture; starts vite on port 5199)
-- **Typecheck / lint:** `npm run typecheck`, `npm run lint` (oxlint)
+- **Dev server:** `pnpm run dev --host 0.0.0.0` (standalone app at `/`, embed fixture at `/embed.html`)
+- **App build:** `pnpm run build` -> `dist/` (nixpacks serves this)
+- **Library build:** `pnpm run build:lib` -> `lib/index.js`, `lib/types/`, `lib/style.css` (vite `--mode lib`, ESM only, every bare import external)
+- **Unit tests:** `pnpm test` (vitest + jsdom + canvas mock)
+- **E2E:** `pnpm run test:e2e` (Playwright/Chromium against the embed fixture; starts vite on port 5199)
+- **Typecheck / lint:** `pnpm run typecheck`, `pnpm run lint` (oxlint)
 
 ## Stack
 

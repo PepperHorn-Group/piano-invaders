@@ -84,8 +84,8 @@ Use `client:only="react"`: the game needs a browser (canvas, Web Audio) and rend
 
 ## Local development of the embed
 
-`npm run dev -- --host 0.0.0.0` serves the standalone app at `/` and a host-page fixture at `/embed.html` (720x480 box at offset 40,120 with a text input above). The Playwright suite (`npm run test:e2e`) drives that fixture to check confinement, scoped keyboard input and note/key alignment.
+`pnpm run dev --host 0.0.0.0` serves the standalone app at `/` and a host-page fixture at `/embed.html` (720x480 box at offset 40,120 with a text input above). The Playwright suite (`pnpm run test:e2e`) drives that fixture to check confinement, scoped keyboard input and note/key alignment.
 
 ## Building the package
 
-`npm run build:lib` emits `lib/index.js` (ESM, every bare import external), `lib/types/**/*.d.ts` and `lib/style.css`. `exports` has `"."` and `"./style.css"`, each with a `source` condition for monorepo consumers.
+`pnpm run build:lib` emits `lib/index.js` (ESM, every bare import external), `lib/types/**/*.d.ts` and `lib/style.css`. `exports` has `"."` and `"./style.css"`, each with a `source` condition for monorepo consumers.

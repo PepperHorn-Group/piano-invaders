@@ -14,7 +14,7 @@ export default defineConfig({
   },
   projects: [{ name: 'chromium', use: { browserName: 'chromium' } }],
   webServer: {
-    command: `npx vite --port ${PORT} --strictPort`,
+    command: `pnpm run dev --port ${PORT} --strictPort`,
     url: `http://localhost:${PORT}/embed.html`,
     reuseExistingServer: false,
     timeout: 60_000,

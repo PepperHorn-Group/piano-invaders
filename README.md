@@ -9,12 +9,12 @@ A retro rhythm game: Space Invaders meets piano. Notes fall from a UFO; press th
 ## Run it
 
 ```bash
-npm install
-npm run dev -- --host 0.0.0.0   # app at /, embed fixture at /embed.html
-npm test                        # unit tests
-npm run test:e2e                # Playwright against the embed fixture
-npm run build                   # standalone app -> dist/
-npm run build:lib               # ESM library -> lib/
+pnpm install
+pnpm run dev --host 0.0.0.0     # app at /, embed fixture at /embed.html
+pnpm test                       # unit tests
+pnpm run test:e2e               # Playwright against the embed fixture
+pnpm run build                  # standalone app -> dist/
+pnpm run build:lib              # ESM library -> lib/
 ```
 
 ## Embed it
