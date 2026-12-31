@@ -6,8 +6,8 @@ import react from '@vitejs/plugin-react';
 const isExternal = (id: string) =>
   !id.startsWith('.') && !id.startsWith('/') && !id.startsWith('\0') && !/^[A-Za-z]:[\\/]/.test(id)
 
-// App build (default): `npm run build` -> dist/
-// Library build: `npm run build:lib` (vite --mode lib) -> lib/ (+ lib/types, lib/style.css)
+// App build (default): `pnpm run build` -> dist/
+// Library build: `pnpm run build:lib` (vite --mode lib) -> lib/ (+ lib/types, lib/style.css)
 export default defineConfig(({ mode }) => ({
   plugins: [react()],
   build: mode === 'lib'

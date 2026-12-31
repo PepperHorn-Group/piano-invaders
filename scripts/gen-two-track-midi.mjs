@@ -1,6 +1,6 @@
 // One-off generator for tests/fixtures/two-track.mid (run: node scripts/gen-two-track-midi.mjs)
 import fs from 'node:fs';
-import tonejs from '../node_modules/@tonejs/midi/build/Midi.js';
+import tonejs from '@tonejs/midi';
 const { Midi } = tonejs;
 const midi = new Midi();
 midi.header.setTempo(100);

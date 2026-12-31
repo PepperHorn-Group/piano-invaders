@@ -4,8 +4,17 @@
 nixPkgs = ["nodejs_24"]
 nixpkgsArchive = "23f9169c4ccce521379e602cc82ed873a1f1b52b"
 
+[phases.install]
+dependsOn = ["setup"]
+paths = ["/opt/pnpm/bin"]
+cmds = [
+  "npm install --global --prefix /opt/pnpm pnpm@10.33.0",
+  "pnpm install --frozen-lockfile --prod=false",
+]
+
 [phases.build]
-cmds = ["npm install", "npm run build"]
+dependsOn = ["install"]
+cmds = ["pnpm run build"]
 
 [start]
-cmd = "npx serve dist -s -l 3000"
+cmd = "pnpm exec serve dist -s -l 3000"
